@@ -16,12 +16,12 @@ This project is a CLI-based network traffic analysis tool built using Python. It
 
 ## Features
 
-- 📡 Capture live network packets  
-- 🔍 Classify traffic into TCP, UDP, DNS, and HTTP  
-- 📊 Generate summary statistics of captured traffic  
-- 📈 Identify top active IP addresses  
-- 📝 Log captured traffic to a file  
-- 🧪 Supports multiple modes (TCP / UDP / DNS / ALL)  
+- Capture live network packets  
+- Classify traffic into TCP, UDP, DNS, and HTTP  
+- Generate summary statistics of captured traffic  
+- Identify top active IP addresses  
+- Log captured traffic to a file  
+- Supports multiple modes (TCP / UDP / DNS / ALL)  
 
 ---
 
@@ -71,7 +71,7 @@ Specify how many packets you want to capture.
 
 ---
 
-## 📊 Sample Output
+## Sample Output
 
 ```
 === Network Traffic Analyzer ===
@@ -160,6 +160,6 @@ All captured traffic is saved to a log file for further analysis.
 
 ---
 
-## 📄 License
+## License
 
 This project is for educational purposes.
